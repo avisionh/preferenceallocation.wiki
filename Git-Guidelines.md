@@ -1,4 +1,3 @@
-# Git Guidelines
 **Purpose**: This page sets out guidelines to follow when using git with projects in R and RStudio.
 
 **Adhering to these guidelines will make life easier for yourself, the team, and any future contributors to the project.**
