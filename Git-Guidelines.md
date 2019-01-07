@@ -41,7 +41,7 @@ E.g. `feature/drill-down`
 ## Commit 
 + **Principle**: Include "what the commit does" as well as "why it does it" if the "what the commit does" message is not sufficient. Like Twitter, any commit message cannot be longer than 80 characters.
 + **Frequency:**  Commit often and early, to ensure you don't lose any work. Don't worry about your `git log` or `git nl` looking ugly. You can clean this up afterwards.
-+ **Naming Convention**: Should follow the below form, where *<type*> and *<subject>* are mandatory, whilst *<body>* and *<footer>* are optional.  
++ **Naming Convention**: Should follow the below form, where *<type*> and *<subject>* are mandatory, whilst *<body*> and *<footer*> are optional.  
     - If *<body>* and *<footer>* are present, *<BLANK LINE>* is mandatory.
 ```
 <type>: <subject>
