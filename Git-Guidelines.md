@@ -1,4 +1,4 @@
-**Purpose**: This page sets out guidelines to follow when using git with projects in R and RStudio.
+**Purpose**: This page sets out guidelines to follow when using git with projects.
 
 **Adhering to these guidelines will make life easier for yourself, the team, and any future contributors to the project.**
 
@@ -7,22 +7,22 @@ Git should be employed whenever work that is being done is going to be shared, e
 ***
 ## Repositories
 + **Principle:** Each repository/repo should cover an entire project, and the name should be descriptive.
-> *e.g. MAT and Academies RAT Single Entity*
+> *e.g. Financial ForecastingRisk Tool*
 
 ***
 ## Branches
 + **Principle**: Each branch should have a single purpose.
 + **Frequency:** Every time you want to work on part of a project, create a branch for it.
 + **Naming Convention**:
-  - `type/name` - this lets branches of the same type be grouped together in VSTS
+  - `type-name` - this lets branches of the same type be grouped together in GitHub
   - Choose short and descriptive names 
-`feature/b1` is not descriptive
-`feature/branch-to-implement-the-functionality-discussed-on-tuesday` is not short
-`feature/dynamic-filter` is short and descriptive
+`feature-b1` is not descriptive
+`feature-branch-to-implement-the-functionality-discussed-on-tuesday` is not short
+`feature-dynamic-filter` is short and descriptive
   - Use hyphens to denote spaces in your branch name
   - Don't include your name on the branch. This is recorded elsewhere by git.
 
-**Note, this is for branches that you are sharing with others. If you are just experimenting on your local machine then feel free to use whatever convention you like. Anything pushed to VSTS must follow these conventions.**
+**Note, this is for branches that you are sharing with others. If you are just experimenting on your local machine then feel free to use whatever convention you like. Anything pushed to GitHub must follow these conventions.**
 
 **Branch Types**
 ```
@@ -35,7 +35,7 @@ format    Changing the format/layout
 
 Any suggestions, let us know!
 ```
-E.g. `feature/drill-down`
+E.g. `feature-drill-down`
 
 ***
 ## Commit 
@@ -80,13 +80,13 @@ chore     Changes to build process or auxiliary tools and libraries such as docu
      - Use the imperative, present tense
 
 ### <footer> (Optional)
-+ References any VSTS work items that this commit addresses
++ References any Jira/Trello work items that this commit addresses
 
 Example
 ```
 feat: include observe and handler expressions
 
-key requirement of RAT Transformation project to get drill-down functionality
+key requirement of transformation project to get drill-down functionality
 
 closes #1234
 ```
@@ -96,7 +96,7 @@ closes #1234
 
 A 'Pull Request' is a request by a developer to have their work (in a branch) **merged** into another branch, usually `master`. For example, when a particular `feature/branch` is complete, it needs to be merged with `master` to allow the other developers to use it.
 
-**Note that a pull request is a VSTS artefact, not a git one!**
+**Note that a pull request is a GitHub artefact, not a git one!**
 
 When you update your branch (by `push`ing your changes to the remote branch on VSTS), you will see you have the option to open a new pull request; this is on the right hand side of the 'Branches' tab, under Code, in VSTS.
 
@@ -115,14 +115,14 @@ Use this box to describe:
 The *Description* box supports markdown, so use **, # and other markdown tags to format your pull request nicely. It doesn't take long, and it makes it much much easier to read!
 
 ### Reviewers
-Here you should add the AD profiles of any colleagues you want to review your changes. By default it will have the entire team group selected. Going forward, this could include the whole of the Analysis and Modelling area, so it is better to get only those people who are involved with your project/repo to review the code. They will be sent an email to tell them that they have been asked to review a pull request, with a link to the PR in VSTS.
+Here you should add the profiles of anybody you want to review your changes. They will be sent an email to tell them that they have been asked to review a pull request, with a link to the PR in GitHub.
 
 ### Linked Work Items
-Use this field to link any work items from VSTS (e.g. User Stories, Tasks, Features, Epics). These will be visible to any reviewers, so they can see the wider context of what you're trying to do. If and when the PR is approved and completed, you will then have the option to automatically close these linked work items, saving time on project management.
+Use this field to link any work items from GitHub/Jira/Trello (e.g. User Stories, Tasks, Features, Epics). These will be visible to any reviewers, so they can see the wider context of what you're trying to do. If and when the PR is approved and completed, you will then have the option to automatically close these linked work items, saving time on project management.
 
 ## If you are asked to review a Pull Request
 
-You can look at the `diff` of the code in VSTS (this is where new code appears in green, old deleted code in red) and you can add comments to the `diff` here. You can also (and you should) `clone` the repo (using `git clone '<url>'`) and test it out locally. This also means any further pull requests you are asked to review can simply be pulled from the remote.
+You can look at the `diff` of the code in GitHub (this is where new code appears in green, old deleted code in red) and you can add comments to the `diff` here. You can also (and you should) `clone` the repo (using `git clone '<url>'`) and test it out locally. This also means any further pull requests you are asked to review can simply be pulled from the remote.
 
 You have the option to 'Approve', 'Approve with Suggestions', 'Wait for Author' or 'Reject' a Pull Request. 
 Comments and Suggestions form a thread at the bottom of the Pull Request page.
@@ -131,7 +131,7 @@ Comments and Suggestions form a thread at the bottom of the Pull Request page.
 
 To complete a pull request once it has been approved, click the blue 'Complete' button in the top right hand side. This will perform the merge and generate a merge commit, with a link to the PR on the right hand side.
 
-**It is not best practice to perform the merge manually from the command line, as this doesn't create the integrated links within VSTS.**
+**It is not best practice to perform the merge manually from the command line, as this doesn't create the integrated links within GitHub.**
 
 ***
 
@@ -140,7 +140,6 @@ These guidelines have been influenced by the following sources:
 + [GitHub Git Style Guide](https://github.com/agis/git-style-guide)
 + [iwisich Git Style Guide](https://gitlab.com/iwisich/git_workflow_example/blob/master/git_style_guide.md)
 + [Gravity Department Blog](http://gravitydept.com/blog/devising-a-git-repository-naming-convention)
-+ DfE Git Guidelines
  
 ***
 
